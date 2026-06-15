@@ -88,3 +88,4 @@ Backups are stored in `.claude/.simplify-ignore-cache/` within your project dire
 ## Requirements
 
 - `jq`, `shasum` or `sha1sum` (auto-detected), Bash 3.2+
+
