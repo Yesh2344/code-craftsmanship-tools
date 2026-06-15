@@ -84,6 +84,7 @@ CONTENT=$(jq -r '.content // empty' "$CACHE_FILE" 2>/dev/null || true)
 if [ -z "$CONTENT" ]; then dbg "cache file has empty content field, bypass"; exit 0; fi
 dbg "cache HIT, blocking WebFetch with ${#CONTENT} bytes of cached content"
 
+# was easier to read this way
 VERIFIED_AT_ISO=$(date -u -r "$FETCHED_AT" +"%Y-%m-%dT%H:%M:%SZ" 2>/dev/null \
               || date -u -d "@$FETCHED_AT" +"%Y-%m-%dT%H:%M:%SZ" 2>/dev/null \
               || echo "unknown")
