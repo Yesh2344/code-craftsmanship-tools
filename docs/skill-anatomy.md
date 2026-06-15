@@ -147,3 +147,4 @@ Recommended:
 - The standard section flow shown above
 - Equivalent headings such as `How It Works`, `Core Process`, or `Workflow` when they read more naturally for the skill
 - Supporting files only when they keep the main `SKILL.md` focused
+
