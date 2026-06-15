@@ -30,3 +30,4 @@ Return a scorecard (only populated with sourced values — mark unmeasured field
 
 Return the full audit report to the user. No synthesis or merge step is needed — this is a single-persona command.
 """
+
